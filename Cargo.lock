@@ -364,9 +364,9 @@ checksum = "a2c754d6c33795a1c324727428e5a7dedb5b06195f9890bdbcba760d3e246563"
 
 [[package]]
 name = "utopia-async"
-version = "0.1.1"
+version = "0.1.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "4e8a219bd8573b2e41157dee4229a16e6e3e36d211fe3afae6d6a769a0f29cdd"
+checksum = "e788dff9a27dc51a80eef2dfbb27735dbc0927086707b9aa4f7b2e5b9191447c"
 dependencies = [
  "futures-util",
  "pin-project-lite",
@@ -378,9 +378,9 @@ dependencies = [
 
 [[package]]
 name = "utopia-async-macros"
-version = "0.1.0"
+version = "0.1.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "fc855aa468fdf1ed8c98c13edb4e1b3697fce72bce0e944cea979d34fefbb10e"
+checksum = "ee616f10cf8b25db7d145fbc410a130f4a13ae1c0918598d4792e529251a1ecb"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -389,7 +389,7 @@ dependencies = [
 
 [[package]]
 name = "utopia-video"
-version = "0.1.0"
+version = "0.2.0"
 dependencies = [
  "quick-xml",
  "rustix",
@@ -397,6 +397,7 @@ dependencies = [
  "tempfile",
  "thiserror",
  "utopia-async",
+ "zeroize",
 ]
 
 [[package]]
@@ -434,6 +435,12 @@ checksum = "eed2df9f5f458664c87437f6758f0d93085b06433bf66b2b84c23c19f3d2012c"
 dependencies = [
  "windows-link 0.101.0",
 ]
+
+[[package]]
+name = "zeroize"
+version = "1.9.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "85ccff8a4805aba1eaa4cd4afcd49f7557dd2cf5fd79ffc37f8959466effc5aa"
 
 [[package]]
 name = "zmij"

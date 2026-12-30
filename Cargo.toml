@@ -13,7 +13,7 @@
 edition = "2024"
 rust-version = "1.100"
 name = "utopia-video"
-version = "0.1.0"
+version = "0.2.0"
 build = false
 publish = true
 autolib = false
@@ -23,7 +23,7 @@ autotests = false
 autobenches = false
 description = "Probes, encodes and packages video with ffmpeg: media details, HLS, DASH and CMAF ladders, stills, sprite sheets and WebVTT subtitles."
 readme = "README.md"
-license = "BSD-3-Clause"
+license = "MIT"
 repository = "https://github.com/appwrite/appwrite"
 
 [package.metadata.utopia]
@@ -45,6 +45,10 @@ path = "tests/ffmpeg.rs"
 [[test]]
 name = "process"
 path = "tests/process.rs"
+
+[[test]]
+name = "shaka"
+path = "tests/shaka.rs"
 
 [dependencies.quick-xml]
 version = "0.41"
@@ -72,7 +76,10 @@ features = [
 version = "2"
 
 [dependencies.utopia-async]
-version = "0.1.1"
+version = "0.1.2"
+
+[dependencies.zeroize]
+version = "1"
 
 [dev-dependencies.tempfile]
 version = "3"
